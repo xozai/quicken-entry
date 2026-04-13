@@ -152,4 +152,8 @@ Pull requests are welcome. Run `npm run lint` before submitting to check for iss
 
 ## License
 
-MIT — see [LICENSE](LICENSE) for details.
+[![MIT License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
+Copyright © 2026 Jose Leos. Released under the [MIT License](LICENSE).
+
+> Quicken is a registered trademark of Quicken Inc. This project is not affiliated with or endorsed by Quicken Inc.
