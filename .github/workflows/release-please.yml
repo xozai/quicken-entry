@@ -24,4 +24,4 @@ jobs:
         if: ${{ steps.release.outputs.pr != '' }}
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh pr merge --auto --squash "${{ fromJSON(steps.release.outputs.pr).number }}"
+        run: gh pr merge --repo xozai/quicken-entry --auto --squash "${{ fromJSON(steps.release.outputs.pr).number }}"
