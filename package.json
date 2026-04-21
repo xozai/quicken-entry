@@ -5,7 +5,9 @@
   "description": "Quickly enter transactions into Quicken for Mac without leaving your workflow",
   "icon": "extension-icon.png",
   "author": "jose_Leos",
-  "categories": ["Finance"],
+  "categories": [
+    "Finance"
+  ],
   "license": "MIT",
   "commands": [
     {
@@ -82,9 +84,18 @@
       "required": false,
       "default": "normal",
       "data": [
-        { "title": "Fast (0.15s)", "value": "fast" },
-        { "title": "Normal (0.30s)", "value": "normal" },
-        { "title": "Slow (0.60s)", "value": "slow" }
+        {
+          "title": "Fast (0.15s)",
+          "value": "fast"
+        },
+        {
+          "title": "Normal (0.30s)",
+          "value": "normal"
+        },
+        {
+          "title": "Slow (0.60s)",
+          "value": "slow"
+        }
       ]
     }
   ],
@@ -105,5 +116,6 @@
     "fix-lint": "ray lint --fix",
     "lint": "ray lint",
     "publish": "npx @raycast/api@latest publish"
-  }
+  },
+  "version": "1.2.0"
 }
